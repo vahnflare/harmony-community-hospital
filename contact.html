@@ -1,0 +1,306 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+          content="Explore sample contact information and a demonstration contact form for the fictional Harmony Community Hospital student project.">
+    <title>Harmony Community Hospital | Contact Us</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="site-header">
+        <div class="container">
+            <a class="logo" href="index.html">
+                <span class="logo-icon" aria-hidden="true">+</span>
+                <span>Harmony Community Hospital</span>
+            </a>
+        </div>
+    </header>
+
+    <nav class="site-nav" aria-label="Main navigation">
+        <div class="container">
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About Us</a></li>
+                <li><a href="services.html">Services</a></li>
+                <li><a href="departments.html">Departments</a></li>
+                <li><a href="doctors.html">Our Doctors</a></li>
+                <li><a href="appointments.html">Appointments</a></li>
+                <li><a href="patients.html">Patients</a></li>
+                <li><a href="visitors.html">Visitors</a></li>
+                <li><a href="faq.html">FAQ</a></li>
+                <li>
+                    <a href="contact.html" aria-current="page">
+                        Contact Us
+                    </a>
+                </li>
+            </ul>
+        </div>
+    </nav>
+
+    <main>
+        <section class="hero" aria-labelledby="contact-heading">
+            <div class="container">
+                <p class="eyebrow">Connection starts with a conversation.</p>
+
+                <h1 id="contact-heading">
+                    We value clear communication.
+                </h1>
+
+                <p>
+                    Explore sample contact information and try
+                    our demonstration message form for
+                    Harmony Community Hospital.
+                </p>
+
+                <a class="button" href="#contact-form">
+                    Try the Contact Demo
+                </a>
+
+                <a class="button button-secondary" href="faq.html">
+                    Browse Common Questions
+                </a>
+            </div>
+        </section>
+
+        <section class="section" aria-labelledby="details-heading">
+            <div class="container">
+                <h2 id="details-heading">Sample Contact Information</h2>
+
+                <p>
+                    All contact details below are fictional
+                    placeholders for this student project.
+                    They do not connect to an actual hospital.
+                </p>
+
+                <div class="card-grid">
+                    <article class="card">
+                        <h3>Hospital Location</h3>
+                        <p>
+                            Harmony Community Hospital<br>
+                            100 Harmony Way<br>
+                            Harmony, IN 00000
+                        </p>
+                        <p>Fictional address; not a real destination.</p>
+                    </article>
+
+                    <article class="card">
+                        <h3>Phone and Email</h3>
+                        <p>
+                            <strong>Sample phone:</strong><br>
+                            (317) 555-0142
+                        </p>
+                        <p>
+                            <strong>Sample email:</strong><br>
+                            info@harmonyhospital.example
+                        </p>
+                        <p>These details are for display only.</p>
+                    </article>
+
+                    <article class="card">
+                        <h3>Administrative Office Hours</h3>
+                        <p>
+                            <strong>Monday through Friday:</strong><br>
+                            8 a.m. to 5 p.m.
+                        </p>
+                        <p>
+                            <strong>Saturday and Sunday:</strong><br>
+                            Closed
+                        </p>
+                        <p>Sample office hours for this project.</p>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <section class="section" aria-labelledby="message-heading">
+            <div class="container">
+                <h2 id="message-heading">Demonstration Contact Form</h2>
+
+                <div class="form-layout">
+                    <div class="card">
+                        <p id="contact-notice">
+                            <strong>Student project:</strong>
+                            Use made-up details only. This form
+                            displays a preview without sending
+                            or storing your message.
+                        </p>
+
+                        <form id="contact-form"
+                              aria-describedby="contact-notice">
+
+                            <div class="form-field">
+                                <label for="contact-name">
+                                    Sample Name (required)
+                                </label>
+                                <input type="text"
+                                       id="contact-name"
+                                       name="contact-name"
+                                       placeholder="Alex Sample"
+                                       autocomplete="off"
+                                       maxlength="80"
+                                       required>
+                            </div>
+
+                            <div class="form-field">
+                                <label for="contact-email">
+                                    Sample Email (required)
+                                </label>
+                                <input type="email"
+                                       id="contact-email"
+                                       name="contact-email"
+                                       placeholder="alex@example.com"
+                                       autocomplete="off"
+                                       aria-describedby="email-help"
+                                       maxlength="120"
+                                       required>
+                                <p class="form-help" id="email-help">
+                                    Use a demonstration address,
+                                    such as alex@example.com.
+                                </p>
+                            </div>
+
+                            <div class="form-field">
+                                <label for="contact-topic">
+                                    Topic (required)
+                                </label>
+                                <select id="contact-topic"
+                                        name="contact-topic"
+                                        required>
+                                    <option value="">
+                                        Select a topic
+                                    </option>
+                                    <option value="General Information">
+                                        General Information
+                                    </option>
+                                    <option value="Patient Information">
+                                        Patient Information
+                                    </option>
+                                    <option value="Visitor Information">
+                                        Visitor Information
+                                    </option>
+                                    <option value="Website Feedback">
+                                        Website Feedback
+                                    </option>
+                                </select>
+                            </div>
+
+                            <div class="form-field">
+                                <label for="contact-message">
+                                    Sample Message (required)
+                                </label>
+                                <textarea id="contact-message"
+                                          name="contact-message"
+                                          rows="6"
+                                          maxlength="1000"
+                                          placeholder="Write a sample question about the website."
+                                          aria-describedby="message-help"
+                                          required></textarea>
+                                <p class="form-help" id="message-help">
+                                    Maximum 1,000 characters.
+                                    Do not include personal health information.
+                                </p>
+                            </div>
+
+                            <button class="button" type="submit">
+                                Preview Demo Message
+                            </button>
+                        </form>
+
+                        <div class="form-result"
+                             id="contact-result"
+                             role="status"
+                             aria-live="polite"></div>
+
+                        <noscript>
+                            <p>
+                                Enable JavaScript to preview
+                                the demonstration message.
+                            </p>
+                        </noscript>
+                    </div>
+
+                    <aside class="callout"
+                           aria-labelledby="resources-heading">
+                        <h3 id="resources-heading">Find Information Quickly</h3>
+
+                        <p>
+                            These pages may help you find
+                            what you are looking for:
+                        </p>
+
+                        <ul>
+                            <li>
+                                <a href="appointments.html">
+                                    Appointment demonstration
+                                </a>
+                            </li>
+                            <li>
+                                <a href="patients.html">
+                                    Patient information
+                                </a>
+                            </li>
+                            <li>
+                                <a href="visitors.html">
+                                    Visitor information
+                                </a>
+                            </li>
+                            <li>
+                                <a href="faq.html">
+                                    Frequently asked questions
+                                </a>
+                            </li>
+                        </ul>
+
+                        <p>
+                            This demonstration is not monitored
+                            and cannot receive requests for care.
+                        </p>
+                    </aside>
+                </div>
+            </div>
+        </section>
+
+        <section class="section" aria-labelledby="arrival-heading">
+            <div class="container">
+                <div class="callout">
+                    <h2 id="arrival-heading">Looking for Arrival Information?</h2>
+
+                    <p>
+                        Our visitor page describes the fictional
+                        campus parking area, main entrance,
+                        and welcome desk.
+                    </p>
+
+                    <a href="visitors.html">
+                        Explore visitor information
+                    </a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="container">
+            <p>&copy; 2026 Harmony Community Hospital.</p>
+            <p>
+                Fictional hospital &mdash; student project.
+                This website does not provide medical services.
+            </p>
+        </div>
+    </footer>
+
+    <script>
+        const contactForm = document.getElementById("contact-form");
+        const contactName = document.getElementById("contact-name");
+        const contactMessage = document.getElementById("contact-message");
+        const contactResult = document.getElementById("contact-result");
+
+        function validateText(field, message) {
+            field.setCustomValidity(
+                field.value.trim() ? "" : message
+            );
+        }
+
+        contactForm.add

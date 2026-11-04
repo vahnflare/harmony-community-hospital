@@ -1,0 +1,322 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+          content="Explore a demonstration appointment form for the fictional Harmony Community Hospital student project.">
+    <title>Harmony Community Hospital | Appointments</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="site-header">
+        <div class="container">
+            <a class="logo" href="index.html">
+                <span class="logo-icon" aria-hidden="true">+</span>
+                <span>Harmony Community Hospital</span>
+            </a>
+        </div>
+    </header>
+
+    <nav class="site-nav" aria-label="Main navigation">
+        <div class="container">
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About Us</a></li>
+                <li><a href="services.html">Services</a></li>
+                <li><a href="departments.html">Departments</a></li>
+                <li><a href="doctors.html">Our Doctors</a></li>
+                <li>
+                    <a href="appointments.html" aria-current="page">
+                        Appointments
+                    </a>
+                </li>
+                <li><a href="patients.html">Patients</a></li>
+                <li><a href="visitors.html">Visitors</a></li>
+                <li><a href="faq.html">FAQ</a></li>
+                <li><a href="contact.html">Contact Us</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <main>
+        <section class="hero" aria-labelledby="appointments-heading">
+            <div class="container">
+                <p class="eyebrow">A simple first step.</p>
+
+                <h1 id="appointments-heading">
+                    Plan a visit with our team.
+                </h1>
+
+                <p>
+                    Explore how an appointment request could work
+                    at Harmony Community Hospital through this
+                    interactive student demonstration.
+                </p>
+
+                <a class="button" href="#appointment-form">
+                    Try the Demo Form
+                </a>
+
+                <a class="button button-secondary" href="doctors.html">
+                    Meet Our Doctors
+                </a>
+            </div>
+        </section>
+
+        <section class="section" aria-labelledby="process-heading">
+            <div class="container">
+                <h2 id="process-heading">How the Demo Works</h2>
+
+                <div class="card-grid">
+                    <article class="card">
+                        <h3>1. Choose a Department</h3>
+                        <p>
+                            Select one of the sample departments
+                            available for a scheduled visit.
+                        </p>
+                    </article>
+
+                    <article class="card">
+                        <h3>2. Select Your Preferences</h3>
+                        <p>
+                            Choose a future date and a preferred
+                            time of day for your sample request.
+                        </p>
+                    </article>
+
+                    <article class="card">
+                        <h3>3. Preview Your Request</h3>
+                        <p>
+                            Submit the form to display a demonstration
+                            message on this page.
+                        </p>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <section class="section" aria-labelledby="form-heading">
+            <div class="container">
+                <h2 id="form-heading">Demonstration Appointment Form</h2>
+
+                <div class="form-layout">
+                    <div class="card">
+                        <p id="demo-notice">
+                            <strong>Student project:</strong>
+                            Use made-up details only. This form does
+                            not send or store information and cannot
+                            book an appointment.
+                        </p>
+
+                        <form id="appointment-form"
+                              aria-describedby="demo-notice">
+
+                            <div class="form-field">
+                                <label for="demo-name">
+                                    Sample Patient Name (required)
+                                </label>
+                                <input type="text"
+                                       id="demo-name"
+                                       name="demo-name"
+                                       placeholder="Example: Alex Sample"
+                                       autocomplete="off"
+                                       maxlength="80"
+                                       required>
+                            </div>
+
+                            <div class="form-field">
+                                <label for="department">
+                                    Department (required)
+                                </label>
+                                <select id="department"
+                                        name="department"
+                                        required>
+                                    <option value="">
+                                        Select a department
+                                    </option>
+                                    <option value="Family Medicine">
+                                        Family Medicine
+                                    </option>
+                                    <option value="Pediatrics">
+                                        Pediatrics
+                                    </option>
+                                    <option value="Cardiology">
+                                        Cardiology
+                                    </option>
+                                    <option value="General Surgery">
+                                        General Surgery Consultation
+                                    </option>
+                                    <option value="Diagnostic Imaging">
+                                        Diagnostic Imaging
+                                    </option>
+                                </select>
+                            </div>
+
+                            <div class="form-field">
+                                <label for="preferred-date">
+                                    Preferred Date (required)
+                                </label>
+                                <input type="date"
+                                       id="preferred-date"
+                                       name="preferred-date"
+                                       aria-describedby="date-help"
+                                       required>
+                                <p class="form-help" id="date-help">
+                                    Choose a date after today.
+                                    Dates shown do not represent
+                                    actual availability.
+                                </p>
+                            </div>
+
+                            <div class="form-field">
+                                <label for="preferred-time">
+                                    Preferred Time (required)
+                                </label>
+                                <select id="preferred-time"
+                                        name="preferred-time"
+                                        required>
+                                    <option value="">
+                                        Select a time preference
+                                    </option>
+                                    <option value="Morning">
+                                        Morning: 9 a.m. to noon
+                                    </option>
+                                    <option value="Afternoon">
+                                        Afternoon: 1 p.m. to 4 p.m.
+                                    </option>
+                                </select>
+                            </div>
+
+                            <button class="button" type="submit">
+                                Preview Demo Request
+                            </button>
+                        </form>
+
+                        <p class="form-result"
+                           id="appointment-result"
+                           role="status"
+                           aria-live="polite"></p>
+
+                        <noscript>
+                            <p>
+                                Enable JavaScript to preview the
+                                demonstration request.
+                            </p>
+                        </noscript>
+                    </div>
+
+                    <aside class="callout"
+                           aria-labelledby="before-heading">
+                        <h3 id="before-heading">Before You Explore</h3>
+
+                        <p>
+                            Learn about our fictional medical team
+                            and the departments represented in
+                            this project.
+                        </p>
+
+                        <ul>
+                            <li>
+                                <a href="doctors.html">
+                                    Meet our doctors
+                                </a>
+                            </li>
+                            <li>
+                                <a href="departments.html">
+                                    Explore departments
+                                </a>
+                            </li>
+                            <li>
+                                <a href="patients.html">
+                                    Read patient information
+                                </a>
+                            </li>
+                        </ul>
+
+                        <p>
+                            No appointment is scheduled when you
+                            submit this demonstration.
+                        </p>
+                    </aside>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="container">
+            <p>&copy; 2026 Harmony Community Hospital.</p>
+            <p>
+                Fictional hospital &mdash; student project.
+                This website does not provide medical services.
+            </p>
+        </div>
+    </footer>
+
+    <script>
+        const form = document.getElementById("appointment-form");
+        const dateInput = document.getElementById("preferred-date");
+        const result = document.getElementById("appointment-result");
+
+        function updateMinimumDate() {
+            const tomorrow = new Date();
+            tomorrow.setDate(tomorrow.getDate() + 1);
+
+            const year = tomorrow.getFullYear();
+            const month = String(tomorrow.getMonth() + 1).padStart(2, "0");
+            const day = String(tomorrow.getDate()).padStart(2, "0");
+
+            dateInput.min = `${year}-${month}-${day}`;
+        }
+
+        updateMinimumDate();
+
+        dateInput.addEventListener("focus", updateMinimumDate);
+
+        form.addEventListener("input", function () {
+            result.textContent = "";
+        });
+
+        form.addEventListener("submit", function (event) {
+            event.preventDefault();
+            updateMinimumDate();
+
+            if (!form.reportValidity()) {
+                return;
+            }
+
+            const name = document.getElementById("demo-name").value.trim();
+            const department = document.getElementById("department").value;
+            const time = document.getElementById("preferred-time").value;
+
+            if (!name) {
+                document.getElementById("demo-name").setCustomValidity(
+                    "Enter a made-up patient name."
+                );
+                form.reportValidity();
+                return;
+            }
+
+            const selectedDate = new Date(dateInput.value + "T12:00:00");
+            const readableDate = selectedDate.toLocaleDateString("en-US", {
+                year: "numeric",
+                month: "long",
+                day: "numeric"
+            });
+
+            result.textContent =
+                `Demo preview for ${name}: ${department}, ` +
+                `${readableDate}, ${time.toLowerCase()}. ` +
+                "Nothing was sent or stored, and no appointment was booked.";
+        });
+
+        document.getElementById("demo-name").addEventListener(
+            "input",
+            function () {
+                this.setCustomValidity("");
+            }
+        );
+    </script>
+</body>
+</html>
