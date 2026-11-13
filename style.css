@@ -15,9 +15,23 @@
 body {
     margin: 0;
     background-color: var(--background);
+    background-image: url("Harmony Images/hospital-background-blurred.png");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
     color: var(--text);
     font-family: Arial, Helvetica, sans-serif;
     line-height: 1.6;
+}
+
+/* Centered page */
+.page-wrapper {
+    width: 90%;
+    max-width: 1200px;
+    margin: 20px auto;
+    background-color: var(--background);
+    box-shadow: 0 4px 16px rgba(0, 0, 0, 0.3);
 }
 
 .container {
@@ -97,6 +111,16 @@ a:focus-visible {
     outline-color: #7DE2E2;
 }
 
+/* Hospital banner */
+#homehero {
+    height: clamp(220px, 30vw, 400px);
+    background-color: var(--pale-teal);
+    background-image: url("Harmony Images/hospital-exterior.png");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
 /* Home page introduction */
 .hero {
     background-color: var(--navy);
@@ -123,6 +147,7 @@ a:focus-visible {
     max-width: 680px;
 }
 
+/* Buttons */
 .button {
     display: inline-block;
     margin: 12px 8px 0 0;
@@ -177,6 +202,15 @@ h2 {
     background-color: var(--white);
 }
 
+/* Card images on all screen sizes */
+.card-image {
+    display: block;
+    width: 100%;
+    height: auto;
+    margin-bottom: 18px;
+    border-radius: 8px;
+}
+
 .card h3 {
     margin-top: 0;
 }
@@ -208,20 +242,6 @@ h2 {
     margin: 6px 0;
 }
 
-/* Smaller screens */
-@media (max-width: 760px) {
-    .card-grid {
-        grid-template-columns: 1fr;
-    }
-
-    .logo {
-        font-size: 18px;
-    }
-
-    .hero {
-        padding: 40px 0;
-    }
-}
 /* Expandable FAQ questions */
 .faq-list {
     display: grid;
@@ -260,4 +280,66 @@ h2 {
 
 .faq-answer {
     padding: 0 20px 8px;
+}
+
+/* Smaller screens */
+@media (max-width: 760px) {
+    body {
+        background-attachment: scroll;
+    }
+
+    .page-wrapper {
+        width: 96%;
+        margin: 10px auto;
+    }
+
+    .card-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .logo {
+        font-size: 18px;
+    }
+
+    .hero {
+        padding: 40px 0;
+    }
+}
+/* Services page hospital image */
+.services-banner {
+    height: clamp(220px, 30vw, 400px);
+    background-color: var(--pale-teal);
+    background-image: url("Harmony Images/hospital-clinical.png");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+/* Visitors page reception banner */
+.visitors-banner {
+    height: clamp(220px, 30vw, 400px);
+    background-color: var(--pale-teal);
+    background-image: url("Harmony Images/hospital-reception.png");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+/* Doctors and Patients page banners */
+.doctors-banner,
+.patients-banner {
+    height: clamp(220px, 30vw, 400px);
+    background-color: var(--pale-teal);
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+/* Medical team image */
+.doctors-banner {
+    background-image: url("Harmony Images/hospital-team.png");
+    background-position: center 30%;
+}
+
+/* Patient room image */
+.patients-banner {
+    background-image: url("Harmony Images/hospital-patient-room.png");
 }
